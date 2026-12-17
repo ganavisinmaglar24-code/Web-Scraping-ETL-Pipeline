@@ -1,0 +1,16 @@
+========== BOOK SCRAPING SUMMARY REPORT ==========
+
+Total books collected: 1000
+Average book price: £35.07
+Minimum book price: £10.00
+Maximum book price: £59.99
+
+Rating Distribution:
+Three: 203 books
+One: 226 books
+Four: 179 books
+Five: 196 books
+Two: 196 books
+
+Availability Distribution:
+In stock: 1000 books
